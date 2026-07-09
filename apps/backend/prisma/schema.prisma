@@ -1,0 +1,435 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- Enums ----------
+
+enum Goal {
+  POUPAR_DINHEIRO
+  COMER_SAUDAVEL
+  GANHAR_MASSA_MUSCULAR
+  PERDER_PESO
+  POUPAR_TEMPO
+  COMER_FAMILIA
+  REDUZIR_DESPERDICIO
+}
+
+enum MealType {
+  PEQUENO_ALMOCO
+  ALMOCO
+  JANTAR
+  SNACK
+}
+
+enum Difficulty {
+  FACIL
+  MEDIO
+  DIFICIL
+}
+
+enum SubscriptionPlan {
+  FREE
+  MONTHLY
+  ANNUAL
+  FAMILY
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  TRIALING
+  CANCELED
+  EXPIRED
+}
+
+enum PriceSource {
+  MANUAL
+  SCRAPE
+  CROWDSOURCE
+  OFFICIAL_API
+  FLYER
+}
+
+enum FeedbackAction {
+  LIKED
+  DISLIKED
+  COOKED
+  SKIPPED
+}
+
+// ---------- Users & preferences ----------
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String?
+  authProvider String   @default("email")
+  countryCode  String   @default("PT")
+  locale       String   @default("pt-PT")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  preference      UserPreference?
+  allergies       UserAllergy[]
+  dietTypes       UserDietType[]
+  equipment       UserEquipment[]
+  supermarkets    UserSupermarket[]
+  foodPreferences UserFoodPreference[]
+  mealPlans       MealPlan[]
+  shoppingLists   ShoppingList[]
+  favoriteRecipes FavoriteRecipe[]
+  feedback        UserFeedback[]
+  pantryItems     PantryItem[]
+  subscription    Subscription?
+}
+
+model UserPreference {
+  id              String     @id @default(cuid())
+  userId          String     @unique
+  householdSize   Int        @default(1)
+  goal            Goal
+  weeklyBudget    Decimal    @db.Decimal(8, 2)
+  cookTimeMinutes Int        @default(30)
+  daysPerWeek     Int        @default(7)
+  mealsPerDay     MealType[]
+  createdAt       DateTime   @default(now())
+  updatedAt       DateTime   @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Allergy {
+  id      String           @id @default(cuid())
+  name    String           @unique
+  users   UserAllergy[]
+  recipes RecipeAllergen[]
+}
+
+model UserAllergy {
+  userId    String
+  allergyId String
+
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  allergy Allergy @relation(fields: [allergyId], references: [id], onDelete: Cascade)
+
+  @@id([userId, allergyId])
+}
+
+model DietType {
+  id      String          @id @default(cuid())
+  name    String          @unique
+  users   UserDietType[]
+  recipes RecipeDietTag[]
+}
+
+model UserDietType {
+  userId     String
+  dietTypeId String
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dietType DietType @relation(fields: [dietTypeId], references: [id], onDelete: Cascade)
+
+  @@id([userId, dietTypeId])
+}
+
+model Equipment {
+  id      String            @id @default(cuid())
+  name    String            @unique
+  users   UserEquipment[]
+  recipes RecipeEquipment[]
+}
+
+model UserEquipment {
+  userId      String
+  equipmentId String
+
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  equipment Equipment @relation(fields: [equipmentId], references: [id], onDelete: Cascade)
+
+  @@id([userId, equipmentId])
+}
+
+// ---------- Supermarkets ----------
+
+model Supermarket {
+  id          String  @id @default(cuid())
+  name        String
+  countryCode String  @default("PT")
+  logoUrl     String?
+
+  users  UserSupermarket[]
+  prices ProductPrice[]
+
+  @@unique([name, countryCode])
+}
+
+model UserSupermarket {
+  userId        String
+  supermarketId String
+  priority      Int    @default(0)
+
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  supermarket Supermarket @relation(fields: [supermarketId], references: [id], onDelete: Cascade)
+
+  @@id([userId, supermarketId])
+}
+
+// ---------- Ingredients, recipes, products ----------
+
+model Ingredient {
+  id          String @id @default(cuid())
+  name        String
+  category    String
+  defaultUnit String
+
+  recipeIngredients   RecipeIngredient[]
+  products            Product[]
+  shoppingListItems   ShoppingListItem[]
+  pantryItems         PantryItem[]
+  userFoodPreferences UserFoodPreference[]
+  substitutionsFrom   RecipeSubstitution[] @relation("SubstitutionOriginal")
+}
+
+model UserFoodPreference {
+  id           String @id @default(cuid())
+  userId       String
+  ingredientId String
+  sentiment    String // like | dislike
+  source       String @default("explicit") // explicit | inferred
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ingredient Ingredient @relation(fields: [ingredientId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ingredientId])
+}
+
+model Recipe {
+  id           String     @id @default(cuid())
+  name         String
+  description  String?
+  imageUrl     String?
+  prepMinutes  Int
+  difficulty   Difficulty
+  servings     Int        @default(2)
+  costEstimate Decimal    @db.Decimal(6, 2)
+  calories     Int
+  proteinG     Int
+  carbsG       Int?
+  fatG         Int?
+  mealType     MealType
+  locale       String     @default("pt-PT")
+  labels       String[]
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  ingredients   RecipeIngredient[]
+  equipment     RecipeEquipment[]
+  allergens     RecipeAllergen[]
+  dietTags      RecipeDietTag[]
+  substitutions RecipeSubstitution[]
+  mealPlanItems MealPlanItem[]
+  favoritedBy   FavoriteRecipe[]
+  feedback      UserFeedback[]
+}
+
+model RecipeIngredient {
+  id           String  @id @default(cuid())
+  recipeId     String
+  ingredientId String
+  quantity     Decimal @db.Decimal(8, 2)
+  unit         String
+
+  recipe     Recipe     @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  ingredient Ingredient @relation(fields: [ingredientId], references: [id], onDelete: Restrict)
+}
+
+model RecipeEquipment {
+  recipeId    String
+  equipmentId String
+
+  recipe    Recipe    @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  equipment Equipment @relation(fields: [equipmentId], references: [id], onDelete: Cascade)
+
+  @@id([recipeId, equipmentId])
+}
+
+model RecipeAllergen {
+  recipeId  String
+  allergyId String
+
+  recipe  Recipe  @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  allergy Allergy @relation(fields: [allergyId], references: [id], onDelete: Cascade)
+
+  @@id([recipeId, allergyId])
+}
+
+model RecipeDietTag {
+  recipeId   String
+  dietTypeId String
+
+  recipe   Recipe   @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  dietType DietType @relation(fields: [dietTypeId], references: [id], onDelete: Cascade)
+
+  @@id([recipeId, dietTypeId])
+}
+
+// Substitution: aponta para um ingrediente "original" já modelado; o substituto
+// fica como texto livre no MVP porque nem sempre corresponde a um Ingredient
+// já existente na base de dados (ex.: "creme vegetal" pode não estar catalogado ainda).
+model RecipeSubstitution {
+  id                       String @id @default(cuid())
+  recipeId                 String
+  originalIngredientId     String
+  substituteIngredientName String
+  reason                   String // preco | alergia | gosto | equipamento
+
+  recipe             Recipe     @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  originalIngredient Ingredient @relation("SubstitutionOriginal", fields: [originalIngredientId], references: [id])
+}
+
+model Product {
+  id          String  @id @default(cuid())
+  ingredientId String
+  name        String
+  brand       String
+  packageSize String
+  imageUrl    String?
+  countryCode String  @default("PT")
+
+  ingredient Ingredient     @relation(fields: [ingredientId], references: [id], onDelete: Restrict)
+  prices     ProductPrice[]
+}
+
+// ---------- Pricing ----------
+
+model ProductPrice {
+  id            String      @id @default(cuid())
+  productId     String
+  supermarketId String
+  price         Decimal     @db.Decimal(8, 2)
+  pricePerUnit  String?
+  promoPrice    Decimal?    @db.Decimal(8, 2)
+  promoEndsAt   DateTime?
+  source        PriceSource @default(MANUAL)
+  capturedAt    DateTime    @default(now())
+
+  product     Product        @relation(fields: [productId], references: [id], onDelete: Cascade)
+  supermarket Supermarket    @relation(fields: [supermarketId], references: [id], onDelete: Cascade)
+  history     PriceHistory[]
+
+  @@index([productId, supermarketId, capturedAt])
+}
+
+model PriceHistory {
+  id             String   @id @default(cuid())
+  productPriceId String
+  price          Decimal  @db.Decimal(8, 2)
+  recordedAt     DateTime @default(now())
+
+  productPrice ProductPrice @relation(fields: [productPriceId], references: [id], onDelete: Cascade)
+}
+
+// ---------- Meal plans & shopping lists ----------
+
+model MealPlan {
+  id            String   @id @default(cuid())
+  userId        String
+  weekStartDate DateTime
+  status        String   @default("active") // draft | active | archived
+  createdAt     DateTime @default(now())
+
+  user          User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items         MealPlanItem[]
+  shoppingLists ShoppingList[]
+}
+
+model MealPlanItem {
+  id               String   @id @default(cuid())
+  mealPlanId       String
+  recipeId         String
+  dayOfWeek        Int
+  mealType         MealType
+  servingsOverride Int?
+
+  mealPlan MealPlan @relation(fields: [mealPlanId], references: [id], onDelete: Cascade)
+  recipe   Recipe   @relation(fields: [recipeId], references: [id], onDelete: Restrict)
+}
+
+model ShoppingList {
+  id         String   @id @default(cuid())
+  mealPlanId String
+  userId     String
+  status     String   @default("open") // open | completed
+  createdAt  DateTime @default(now())
+
+  mealPlan MealPlan           @relation(fields: [mealPlanId], references: [id], onDelete: Cascade)
+  user     User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  items    ShoppingListItem[]
+}
+
+model ShoppingListItem {
+  id              String  @id @default(cuid())
+  shoppingListId  String
+  ingredientId    String
+  quantity        Decimal @db.Decimal(8, 2)
+  unit            String
+  category        String
+  isOwnedAtHome   Boolean @default(false)
+  chosenProductId String?
+  manuallyAdded   Boolean @default(false)
+
+  shoppingList ShoppingList @relation(fields: [shoppingListId], references: [id], onDelete: Cascade)
+  ingredient   Ingredient   @relation(fields: [ingredientId], references: [id], onDelete: Restrict)
+}
+
+model PantryItem {
+  id           String   @id @default(cuid())
+  userId       String
+  ingredientId String
+  quantity     Decimal  @db.Decimal(8, 2)
+  unit         String
+  addedAt      DateTime @default(now())
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ingredient Ingredient @relation(fields: [ingredientId], references: [id], onDelete: Cascade)
+}
+
+model FavoriteRecipe {
+  id        String   @id @default(cuid())
+  userId    String
+  recipeId  String
+  createdAt DateTime @default(now())
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recipe Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, recipeId])
+}
+
+model UserFeedback {
+  id        String         @id @default(cuid())
+  userId    String
+  recipeId  String
+  action    FeedbackAction
+  createdAt DateTime       @default(now())
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  recipe Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+}
+
+// ---------- Billing ----------
+
+model Subscription {
+  id           String             @id @default(cuid())
+  userId       String             @unique
+  planType     SubscriptionPlan   @default(FREE)
+  status       SubscriptionStatus @default(ACTIVE)
+  revenueCatId String?
+  startedAt    DateTime           @default(now())
+  renewsAt     DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

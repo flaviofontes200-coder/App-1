@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Cabaz",
+    "slug": "cabaz",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0F5132",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cabazapp.mobile"
+    },
+    "android": {
+      "package": "com.cabazapp.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F5132"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": []
+  }
+}
