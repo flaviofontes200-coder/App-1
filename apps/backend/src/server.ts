@@ -5,6 +5,8 @@ import { healthRoutes } from "./routes/health.js";
 import { recipeRoutes } from "./routes/recipes.js";
 import { supermarketRoutes } from "./routes/supermarkets.js";
 import { productRoutes } from "./routes/products.js";
+import { favoriteRoutes } from "./routes/favorites.js";
+import { pantryRoutes } from "./routes/pantry.js";
 
 const app = Fastify({ logger: true });
 
@@ -13,6 +15,8 @@ await app.register(healthRoutes);
 await app.register(recipeRoutes);
 await app.register(supermarketRoutes);
 await app.register(productRoutes);
+await app.register(favoriteRoutes);
+await app.register(pantryRoutes);
 
 const port = Number(process.env.PORT ?? 3000);
 
