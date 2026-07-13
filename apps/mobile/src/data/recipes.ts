@@ -55,7 +55,8 @@ export const RECIPES: Recipe[] = [
       "proteica",
       "económica",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frango_arroz_brocolos.png"
   },
   {
     "id": "al_salada_frango_grelhado",
@@ -112,7 +113,8 @@ export const RECIPES: Recipe[] = [
       "proteica",
       "sem glúten",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_frango_grelhado.png"
   },
   {
     "id": "al_bowl_quinoa_frango",
@@ -168,7 +170,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "bowl",
       "alta proteína"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bowl_quinoa_frango.png"
   },
   {
     "id": "al_salmao_grelhado_brocolos",
@@ -235,7 +238,8 @@ export const RECIPES: Recipe[] = [
         "substituteName": "Pescada",
         "reason": "opção mais económica"
       }
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salmao_grelhado_brocolos.png"
   },
   {
     "id": "al_salada_salmao_abacate",
@@ -293,7 +297,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "gourmet",
       "ómega-3"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_salmao_abacate.png"
   },
   {
     "id": "al_frango_batata_doce",
@@ -344,7 +349,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "pós-treino"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frango_batata_doce.png"
   },
   {
     "id": "al_bowl_atum_quinoa",
@@ -401,7 +407,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "bowl",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bowl_atum_quinoa.png"
   },
   {
     "id": "al_wrap_frango_queijo",
@@ -458,7 +465,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "fácil de levar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_wrap_frango_queijo.png"
   },
   {
     "id": "al_lombo_batata_doce_pure",
@@ -510,7 +518,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_lombo_batata_doce_pure.png"
   },
   {
     "id": "al_bacalhau_grao_bico",
@@ -568,7 +577,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bacalhau_grao_bico.png"
   },
   {
     "id": "al_dourada_assada_legumes",
@@ -626,7 +636,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "mediterrânica",
       "forno"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_dourada_assada_legumes.png"
   },
   {
     "id": "al_robalo_grelhado_batata",
@@ -678,7 +689,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "leve"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_robalo_grelhado_batata.png"
   },
   {
     "id": "al_camarao_courgette",
@@ -736,7 +748,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "low carb"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_camarao_courgette.png"
   },
   {
     "id": "al_bowl_tofu_quinoa",
@@ -796,7 +809,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bowl_tofu_quinoa.png"
   },
   {
     "id": "al_frango_estufado_cogumelos",
@@ -854,7 +868,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "cremoso",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frango_estufado_cogumelos.png"
   },
   {
     "id": "al_salada_grao_atum_proteica",
@@ -910,7 +925,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem cozinhar",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_grao_atum_proteica.png"
   },
   {
     "id": "al_espetadas_frango_pimentos",
@@ -967,7 +983,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "grelhados",
       "verão"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_espetadas_frango_pimentos.png"
   },
   {
     "id": "al_carne_peru_legumes",
@@ -1023,7 +1040,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "low carb",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_carne_peru_legumes.png"
   },
   {
     "id": "al_peru_grelhado_salada_mediterranica",
@@ -1083,7 +1101,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "mediterrânica",
       "leve"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_peru_grelhado_salada_mediterranica.png"
   },
   {
     "id": "al_frittata_legumes",
@@ -1144,7 +1163,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "forno",
       "vegetariana"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frittata_legumes.png"
   },
   {
     "id": "al_massa_atum_tomate",
@@ -1201,7 +1221,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_atum_tomate.png"
   },
   {
     "id": "al_arroz_atum",
@@ -1257,7 +1278,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "tradicional"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_atum.png"
   },
   {
     "id": "al_empadao_atum",
@@ -1315,7 +1337,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "família",
       "tradicional"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_empadao_atum.png"
   },
   {
     "id": "al_sopa_legumes_feijao",
@@ -1372,7 +1395,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sopa_legumes_feijao.png"
   },
   {
     "id": "al_salada_grao_bico",
@@ -1428,7 +1452,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem cozinhar",
       "mediterrânica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_grao_bico.png"
   },
   {
     "id": "al_wrap_frango_alface",
@@ -1484,7 +1509,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "fácil de levar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_wrap_frango_alface.png"
   },
   {
     "id": "al_sandes_frango_grelhado",
@@ -1540,7 +1566,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "clássica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sandes_frango_grelhado.png"
   },
   {
     "id": "al_massa_brocolos_alho",
@@ -1602,7 +1629,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "vegetariana"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_brocolos_alho.png"
   },
   {
     "id": "al_arroz_frango_simples",
@@ -1657,7 +1685,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_frango_simples.png"
   },
   {
     "id": "al_feijoada_legumes",
@@ -1712,7 +1741,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "vegetariana"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_feijoada_legumes.png"
   },
   {
     "id": "al_lentilhas_estufadas",
@@ -1769,7 +1799,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "alta fibra"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_lentilhas_estufadas.png"
   },
   {
     "id": "al_salada_atum_feijao",
@@ -1825,7 +1856,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem cozinhar",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_atum_feijao.png"
   },
   {
     "id": "al_batata_murro_ovos",
@@ -1883,7 +1915,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_batata_murro_ovos.png"
   },
   {
     "id": "al_massa_molho_tomate_oregao",
@@ -1941,7 +1974,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_molho_tomate_oregao.png"
   },
   {
     "id": "al_arroz_legumes",
@@ -1997,7 +2031,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "vegan"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_legumes.png"
   },
   {
     "id": "al_tortilha_batata",
@@ -2055,7 +2090,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "espanhola",
       "família"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_tortilha_batata.png"
   },
   {
     "id": "al_wrap_grao_bico",
@@ -2111,7 +2147,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "sem cozinhar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_wrap_grao_bico.png"
   },
   {
     "id": "al_sopa_abobora",
@@ -2168,7 +2205,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sopa_abobora.png"
   },
   {
     "id": "al_salada_massa_fria",
@@ -2225,7 +2263,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "para levar",
       "fresca"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_massa_fria.png"
   },
   {
     "id": "al_arroz_frango_legumes",
@@ -2280,7 +2319,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "completa"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_frango_legumes.png"
   },
   {
     "id": "al_feijao_preto_arroz",
@@ -2336,7 +2376,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "vegan"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_feijao_preto_arroz.png"
   },
   {
     "id": "al_sandes_atum",
@@ -2391,7 +2432,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "fácil de levar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sandes_atum.png"
   },
   {
     "id": "al_pure_batata_salsicha",
@@ -2446,7 +2488,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "família",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_pure_batata_salsicha.png"
   },
   {
     "id": "al_salada_cesar_simples",
@@ -2504,7 +2547,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "clássica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_cesar_simples.png"
   },
   {
     "id": "al_massa_feijao_preto_milho",
@@ -2561,7 +2605,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "tex-mex"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_feijao_preto_milho.png"
   },
   {
     "id": "ja_salmao_airfryer_batata_doce",
@@ -2619,7 +2664,8 @@ export const RECIPES: Recipe[] = [
         "substituteName": "Pescada",
         "reason": "opção mais económica"
       }
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salmao_airfryer_batata_doce.png"
   },
   {
     "id": "ja_bacalhau_assado_batata_murro",
@@ -2677,7 +2723,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_bacalhau_assado_batata_murro.png"
   },
   {
     "id": "ja_frango_bimby_legumes",
@@ -2732,7 +2779,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "robot de cozinha",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_frango_bimby_legumes.png"
   },
   {
     "id": "ja_costeletas_porco_grelhadas",
@@ -2787,7 +2835,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_costeletas_porco_grelhadas.png"
   },
   {
     "id": "ja_camarao_alho_limao",
@@ -2845,7 +2894,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "leve"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_camarao_alho_limao.png"
   },
   {
     "id": "ja_dourada_airfryer",
@@ -2897,7 +2947,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "airfryer",
       "leve"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_dourada_airfryer.png"
   },
   {
     "id": "ja_hamburguer_frango_caseiro",
@@ -2954,7 +3005,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "caseiro",
       "família"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_hamburguer_frango_caseiro.png"
   },
   {
     "id": "ja_almondegas_molho_tomate",
@@ -3011,7 +3063,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "família",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_almondegas_molho_tomate.png"
   },
   {
     "id": "ja_frango_panela_pressao_legumes",
@@ -3066,7 +3119,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "panela de pressão"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_frango_panela_pressao_legumes.png"
   },
   {
     "id": "ja_salada_morna_lentilhas_salmao",
@@ -3124,7 +3178,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "ómega-3",
       "completa"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_morna_lentilhas_salmao.png"
   },
   {
     "id": "ja_tofu_grelhado_legumes",
@@ -3184,7 +3239,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tofu_grelhado_legumes.png"
   },
   {
     "id": "ja_pescada_grelhada_legumes",
@@ -3242,7 +3298,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "leve",
       "económica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_pescada_grelhada_legumes.png"
   },
   {
     "id": "ja_quiche_espinafres_queijo",
@@ -3300,7 +3357,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "forno",
       "vegetariana"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_quiche_espinafres_queijo.png"
   },
   {
     "id": "ja_carne_vaca_grelhada_salada",
@@ -3356,7 +3414,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_carne_vaca_grelhada_salada.png"
   },
   {
     "id": "ja_perna_frango_assada_batata",
@@ -3411,7 +3470,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "família",
       "tradicional"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_perna_frango_assada_batata.png"
   },
   {
     "id": "ja_salteado_camarao_legumes_variados",
@@ -3468,7 +3528,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "colorida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salteado_camarao_legumes_variados.png"
   },
   {
     "id": "ja_robalo_airfryer_legumes",
@@ -3524,7 +3585,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "airfryer",
       "leve"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_robalo_airfryer_legumes.png"
   },
   {
     "id": "ja_hamburguer_vegetariano_grao",
@@ -3581,7 +3643,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "criativa"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_hamburguer_vegetariano_grao.png"
   },
   {
     "id": "ja_frango_grelhado_couve_flor",
@@ -3632,7 +3695,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "low carb",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_frango_grelhado_couve_flor.png"
   },
   {
     "id": "ja_almondegas_peru_pure_batata_doce",
@@ -3689,7 +3753,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "família",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_almondegas_peru_pure_batata_doce.png"
   },
   {
     "id": "ja_omelete_proteica_salada",
@@ -3748,7 +3813,8 @@ export const RECIPES: Recipe[] = [
       "rápida",
       "proteica",
       "sem glúten"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_omelete_proteica_salada.png"
   },
   {
     "id": "ja_sopa_courgette",
@@ -3805,7 +3871,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "leve",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_courgette.png"
   },
   {
     "id": "ja_tosta_mista_salada",
@@ -3862,7 +3929,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "clássica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tosta_mista_salada.png"
   },
   {
     "id": "ja_massa_molho_cogumelos",
@@ -3919,7 +3987,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "cremoso",
       "vegetariana"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_massa_molho_cogumelos.png"
   },
   {
     "id": "ja_sandes_fiambre_queijo",
@@ -3967,7 +4036,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "sem cozinhar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sandes_fiambre_queijo.png"
   },
   {
     "id": "ja_salada_ovo_maionese",
@@ -4018,7 +4088,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "sem glúten"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_ovo_maionese.png"
   },
   {
     "id": "ja_sopa_grao_bico",
@@ -4075,7 +4146,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_grao_bico.png"
   },
   {
     "id": "ja_wrap_queijo_tomate",
@@ -4125,7 +4197,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegetariana",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_wrap_queijo_tomate.png"
   },
   {
     "id": "ja_arroz_tomate_ovos",
@@ -4182,7 +4255,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_arroz_tomate_ovos.png"
   },
   {
     "id": "ja_pure_batata_atum",
@@ -4238,7 +4312,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_pure_batata_atum.png"
   },
   {
     "id": "ja_salada_milho_atum",
@@ -4292,7 +4367,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem cozinhar",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_milho_atum.png"
   },
   {
     "id": "ja_sopa_feijao_couve",
@@ -4349,7 +4425,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "tradicional"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_feijao_couve.png"
   },
   {
     "id": "ja_massa_courgette_ralada",
@@ -4407,7 +4484,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegetariana",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_massa_courgette_ralada.png"
   },
   {
     "id": "ja_tosta_sardinha",
@@ -4459,7 +4537,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tosta_sardinha.png"
   },
   {
     "id": "ja_omelete_queijo_fiambre",
@@ -4512,7 +4591,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_omelete_queijo_fiambre.png"
   },
   {
     "id": "ja_sopa_cenoura",
@@ -4568,7 +4648,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "clássica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_cenoura.png"
   },
   {
     "id": "ja_crepe_salgado_queijo",
@@ -4626,7 +4707,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "família",
       "versátil"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_crepe_salgado_queijo.png"
   },
   {
     "id": "ja_salada_couve_milho",
@@ -4680,7 +4762,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "crocante",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_couve_milho.png"
   },
   {
     "id": "ja_sandes_atum_milho",
@@ -4729,7 +4812,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sandes_atum_milho.png"
   },
   {
     "id": "ja_sopa_juliana",
@@ -4785,7 +4869,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "clássica",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_juliana.png"
   },
   {
     "id": "ja_massa_ovo_queijo",
@@ -4843,7 +4928,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "cremoso",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_massa_ovo_queijo.png"
   },
   {
     "id": "ja_tosta_queijo_derretido_fiambre",
@@ -4899,7 +4985,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tosta_queijo_derretido_fiambre.png"
   },
   {
     "id": "ja_salada_feijao_frade",
@@ -4953,7 +5040,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem cozinhar",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_feijao_frade.png"
   },
   {
     "id": "ja_sopa_tomate",
@@ -5009,7 +5097,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "reconfortante",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_tomate.png"
   },
   {
     "id": "ja_batata_assada_atum",
@@ -5066,7 +5155,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "reconfortante",
       "criativa"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_batata_assada_atum.png"
   },
   {
     "id": "pa_overnight_oats_banana",
@@ -5129,7 +5219,8 @@ export const RECIPES: Recipe[] = [
         "substituteName": "Bebida de aveia",
         "reason": "opção vegan/sem lactose"
       }
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_overnight_oats_banana.png"
   },
   {
     "id": "pa_papas_aveia_maca",
@@ -5181,7 +5272,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "reconfortante",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_papas_aveia_maca.png"
   },
   {
     "id": "pa_omelete_queijo",
@@ -5235,7 +5327,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_omelete_queijo.png"
   },
   {
     "id": "pa_omelete_espinafres_feta",
@@ -5295,7 +5388,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "mediterrânica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_omelete_espinafres_feta.png"
   },
   {
     "id": "pa_tosta_abacate_ovo",
@@ -5360,7 +5454,8 @@ export const RECIPES: Recipe[] = [
         "substituteName": "Pão de forma sem glúten",
         "reason": "alergia a glúten"
       }
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_tosta_abacate_ovo.png"
   },
   {
     "id": "pa_tosta_queijo_tomate",
@@ -5418,7 +5513,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_tosta_queijo_tomate.png"
   },
   {
     "id": "pa_iogurte_granola_mel",
@@ -5468,7 +5564,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem preparação",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_iogurte_granola_mel.png"
   },
   {
     "id": "pa_smoothie_banana_manteiga_amendoim",
@@ -5528,7 +5625,8 @@ export const RECIPES: Recipe[] = [
         "substituteName": "Bebida de amêndoa",
         "reason": "opção vegan/sem lactose"
       }
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_smoothie_banana_manteiga_amendoim.png"
   },
   {
     "id": "pa_smoothie_verde",
@@ -5579,7 +5677,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "detox"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_smoothie_verde.png"
   },
   {
     "id": "pa_panquecas_aveia_banana",
@@ -5638,7 +5737,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem glúten",
       "criança-friendly"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_panquecas_aveia_banana.png"
   },
   {
     "id": "pa_rabanadas_simples",
@@ -5695,7 +5795,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "tradicional",
       "reconfortante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_rabanadas_simples.png"
   },
   {
     "id": "pa_papas_aveia_proteicas",
@@ -5746,7 +5847,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "alta proteína",
       "pós-treino"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_papas_aveia_proteicas.png"
   },
   {
     "id": "pa_wrap_ovo_fiambre",
@@ -5804,7 +5906,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "fácil de levar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_wrap_ovo_fiambre.png"
   },
   {
     "id": "pa_chia_pudding_frutos_vermelhos",
@@ -5853,7 +5956,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "sem preparação de manhã"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_chia_pudding_frutos_vermelhos.png"
   },
   {
     "id": "pa_iogurte_soja_aveia_mirtilo",
@@ -5903,7 +6007,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "sem lactose"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_iogurte_soja_aveia_mirtilo.png"
   },
   {
     "id": "pa_ovos_mexidos_cogumelos",
@@ -5956,7 +6061,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "low carb"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_ovos_mexidos_cogumelos.png"
   },
   {
     "id": "pa_sandes_queijo_fresco_pepino",
@@ -6006,7 +6112,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "sem cozinhar"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_sandes_queijo_fresco_pepino.png"
   },
   {
     "id": "pa_bowl_iogurte_frutas",
@@ -6061,7 +6168,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "visual",
       "saudável"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_bowl_iogurte_frutas.png"
   },
   {
     "id": "pa_muffins_aveia_banana",
@@ -6119,7 +6227,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "para a semana toda",
       "criança-friendly"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_muffins_aveia_banana.png"
   },
   {
     "id": "pa_tosta_manteiga_amendoim_banana",
@@ -6171,7 +6280,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "energética"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_tosta_manteiga_amendoim_banana.png"
   },
   {
     "id": "sn_tosta_ovo_queijo",
@@ -6224,7 +6334,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_tosta_ovo_queijo.png"
   },
   {
     "id": "sn_cenoura_humus",
@@ -6278,7 +6389,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "saudável"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_cenoura_humus.png"
   },
   {
     "id": "sn_maca_manteiga_amendoim",
@@ -6324,7 +6436,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem preparação",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_maca_manteiga_amendoim.png"
   },
   {
     "id": "sn_mix_frutos_secos",
@@ -6370,7 +6483,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem preparação",
       "energético"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_mix_frutos_secos.png"
   },
   {
     "id": "sn_iogurte_noz_mel",
@@ -6421,7 +6535,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "sem preparação"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_iogurte_noz_mel.png"
   },
   {
     "id": "sn_bolinhas_energeticas_aveia",
@@ -6471,7 +6586,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "para a semana toda",
       "energético"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_bolinhas_energeticas_aveia.png"
   },
   {
     "id": "sn_queijo_fresco_tomate_cherry",
@@ -6517,7 +6633,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem preparação",
       "leve"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_queijo_fresco_tomate_cherry.png"
   },
   {
     "id": "sn_banana_chocolate",
@@ -6561,7 +6678,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "doce",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_banana_chocolate.png"
   },
   {
     "id": "sn_torradas_arroz_atum",
@@ -6605,7 +6723,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem glúten",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_torradas_arroz_atum.png"
   },
   {
     "id": "sn_ovo_cozido",
@@ -6648,7 +6767,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "barata",
       "pós-treino"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_ovo_cozido.png"
   },
   {
     "id": "sn_smoothie_morango_iogurte",
@@ -6699,7 +6819,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "refrescante",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_smoothie_morango_iogurte.png"
   },
   {
     "id": "sn_edamame_temperado",
@@ -6748,7 +6869,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "proteica"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_edamame_temperado.png"
   },
   {
     "id": "sn_pepino_queijo_creme",
@@ -6792,7 +6914,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "leve",
       "sem preparação"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_pepino_queijo_creme.png"
   },
   {
     "id": "sn_mini_sandes_fiambre",
@@ -6835,7 +6958,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "barata"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_mini_sandes_fiambre.png"
   },
   {
     "id": "sn_amendoas_frutos_vermelhos",
@@ -6880,7 +7004,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem preparação",
       "antioxidante"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_amendoas_frutos_vermelhos.png"
   },
   {
     "id": "sn_iogurte_grego_chia",
@@ -6924,7 +7049,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "proteica",
       "fibra"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_iogurte_grego_chia.png"
   },
   {
     "id": "sn_tosta_integral_queijo_creme",
@@ -6971,7 +7097,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "rápida",
       "integral"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_tosta_integral_queijo_creme.png"
   },
   {
     "id": "sn_batata_doce_airfryer_palitos",
@@ -7017,7 +7144,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "airfryer",
       "vegan"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_batata_doce_airfryer_palitos.png"
   },
   {
     "id": "sn_bolachas_arroz_manteiga_amendoim",
@@ -7056,7 +7184,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "sem glúten",
       "rápida"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_bolachas_arroz_manteiga_amendoim.png"
   },
   {
     "id": "sn_gelado_banana_caseiro",
@@ -7098,7 +7227,8 @@ export const RECIPES: Recipe[] = [
     "labels": [
       "vegan",
       "sobremesa saudável"
-    ]
+    ],
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_gelado_banana_caseiro.png"
   }
 ];
 

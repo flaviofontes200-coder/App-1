@@ -5,6 +5,7 @@ import { ScreenContainer } from "@/components/ScreenContainer";
 import { Card } from "@/components/Card";
 import { Tag } from "@/components/Tag";
 import { Button } from "@/components/Button";
+import { RecipeHeroImage } from "@/components/RecipeHeroImage";
 import { useAppStore } from "@/store/useAppStore";
 import { useTheme } from "@/theme";
 import { getRecipe } from "@/data/recipes";
@@ -35,9 +36,7 @@ export function RecipeDetailScreen({ route }: Props) {
 
   return (
     <ScreenContainer>
-      <View style={{ alignItems: "center" }}>
-        <Text style={{ fontSize: 96 }}>{recipe.imageEmoji}</Text>
-      </View>
+      <RecipeHeroImage imageUrl={recipe.imageUrl} imageEmoji={recipe.imageEmoji} />
       <Text style={[typography.display, { color: colors.text }]}>{recipe.name}</Text>
 
       <View style={{ flexDirection: "row", flexWrap: "wrap", gap: spacing.sm }}>

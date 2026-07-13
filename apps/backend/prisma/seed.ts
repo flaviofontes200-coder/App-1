@@ -30,6 +30,7 @@ interface ContentRecipe {
   proteinG: number;
   carbsG?: number;
   fatG?: number;
+  imageUrl?: string;
   dietTags: string[];
   allergens: string[];
   equipment: string[];
@@ -134,10 +135,15 @@ async function main() {
 
   let created = 0;
   let skipped = 0;
+  let imageUrlsBackfilled = 0;
   for (const recipe of contentRecipes) {
     const existingRecipe = await prisma.recipe.findFirst({ where: { name: recipe.name } });
     if (existingRecipe) {
       skipped++;
+      if (recipe.imageUrl && existingRecipe.imageUrl !== recipe.imageUrl) {
+        await prisma.recipe.update({ where: { id: existingRecipe.id }, data: { imageUrl: recipe.imageUrl } });
+        imageUrlsBackfilled++;
+      }
       continue;
     }
 
@@ -152,6 +158,7 @@ async function main() {
         proteinG: recipe.proteinG,
         carbsG: recipe.carbsG ?? null,
         fatG: recipe.fatG ?? null,
+        imageUrl: recipe.imageUrl ?? null,
         mealType: MEAL_TYPE_MAP[recipe.mealType],
         labels: recipe.labels,
         ingredients: {
@@ -185,7 +192,7 @@ async function main() {
     created++;
     if (created % 20 === 0) console.log(`  ...${created} receitas criadas`);
   }
-  console.log(`Receitas criadas: ${created} (já existiam: ${skipped})`);
+  console.log(`Receitas criadas: ${created} (já existiam: ${skipped}, imageUrl atualizado em: ${imageUrlsBackfilled})`);
 
   // ---------- Produtos e preços de demonstração ----------
   const productDefs = [

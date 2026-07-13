@@ -1,0 +1,652 @@
+[
+  {
+    "recipeId": "ja_almondegas_molho_tomate",
+    "recipeName": "Almôndegas de carne com molho de tomate",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_almondegas_molho_tomate.png"
+  },
+  {
+    "recipeId": "ja_almondegas_peru_pure_batata_doce",
+    "recipeName": "Almôndegas de peru com puré de batata-doce",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_almondegas_peru_pure_batata_doce.png"
+  },
+  {
+    "recipeId": "sn_amendoas_frutos_vermelhos",
+    "recipeName": "Amêndoas e frutos vermelhos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_amendoas_frutos_vermelhos.png"
+  },
+  {
+    "recipeId": "al_arroz_atum",
+    "recipeName": "Arroz de atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_atum.png"
+  },
+  {
+    "recipeId": "al_arroz_frango_legumes",
+    "recipeName": "Arroz de frango e legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_frango_legumes.png"
+  },
+  {
+    "recipeId": "al_arroz_frango_simples",
+    "recipeName": "Arroz de frango simples",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_frango_simples.png"
+  },
+  {
+    "recipeId": "al_arroz_legumes",
+    "recipeName": "Arroz de legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_arroz_legumes.png"
+  },
+  {
+    "recipeId": "ja_arroz_tomate_ovos",
+    "recipeName": "Arroz de tomate com ovos estrelados",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_arroz_tomate_ovos.png"
+  },
+  {
+    "recipeId": "ja_bacalhau_assado_batata_murro",
+    "recipeName": "Bacalhau assado com batata a murro",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_bacalhau_assado_batata_murro.png"
+  },
+  {
+    "recipeId": "al_bacalhau_grao_bico",
+    "recipeName": "Bacalhau com grão-de-bico",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bacalhau_grao_bico.png"
+  },
+  {
+    "recipeId": "sn_banana_chocolate",
+    "recipeName": "Banana com chocolate negro derretido",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_banana_chocolate.png"
+  },
+  {
+    "recipeId": "al_batata_murro_ovos",
+    "recipeName": "Batata a murro com ovos estrelados",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_batata_murro_ovos.png"
+  },
+  {
+    "recipeId": "ja_batata_assada_atum",
+    "recipeName": "Batata assada recheada com atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_batata_assada_atum.png"
+  },
+  {
+    "recipeId": "sn_bolachas_arroz_manteiga_amendoim",
+    "recipeName": "Bolachas de arroz com manteiga de amendoim",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_bolachas_arroz_manteiga_amendoim.png"
+  },
+  {
+    "recipeId": "sn_bolinhas_energeticas_aveia",
+    "recipeName": "Bolinhas energéticas de aveia",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_bolinhas_energeticas_aveia.png"
+  },
+  {
+    "recipeId": "pa_bowl_iogurte_frutas",
+    "recipeName": "Bowl de iogurte grego com frutas variadas",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_bowl_iogurte_frutas.png"
+  },
+  {
+    "recipeId": "al_bowl_quinoa_frango",
+    "recipeName": "Bowl de quinoa com frango e legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bowl_quinoa_frango.png"
+  },
+  {
+    "recipeId": "al_bowl_tofu_quinoa",
+    "recipeName": "Bowl de tofu grelhado com quinoa",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bowl_tofu_quinoa.png"
+  },
+  {
+    "recipeId": "al_bowl_atum_quinoa",
+    "recipeName": "Bowl proteico de atum e quinoa",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_bowl_atum_quinoa.png"
+  },
+  {
+    "recipeId": "ja_camarao_alho_limao",
+    "recipeName": "Camarão com alho e limão",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_camarao_alho_limao.png"
+  },
+  {
+    "recipeId": "al_camarao_courgette",
+    "recipeName": "Camarão salteado com courgette",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_camarao_courgette.png"
+  },
+  {
+    "recipeId": "ja_carne_vaca_grelhada_salada",
+    "recipeName": "Carne de vaca grelhada com salada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_carne_vaca_grelhada_salada.png"
+  },
+  {
+    "recipeId": "al_carne_peru_legumes",
+    "recipeName": "Carne picada de peru com legumes salteados",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_carne_peru_legumes.png"
+  },
+  {
+    "recipeId": "pa_chia_pudding_frutos_vermelhos",
+    "recipeName": "Chia pudding com frutos vermelhos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_chia_pudding_frutos_vermelhos.png"
+  },
+  {
+    "recipeId": "ja_costeletas_porco_grelhadas",
+    "recipeName": "Costeletas de porco grelhadas com salada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_costeletas_porco_grelhadas.png"
+  },
+  {
+    "recipeId": "ja_crepe_salgado_queijo",
+    "recipeName": "Crepe salgado de queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_crepe_salgado_queijo.png"
+  },
+  {
+    "recipeId": "al_dourada_assada_legumes",
+    "recipeName": "Dourada assada com legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_dourada_assada_legumes.png"
+  },
+  {
+    "recipeId": "ja_dourada_airfryer",
+    "recipeName": "Dourada na airfryer",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_dourada_airfryer.png"
+  },
+  {
+    "recipeId": "sn_edamame_temperado",
+    "recipeName": "Edamame temperado",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_edamame_temperado.png"
+  },
+  {
+    "recipeId": "al_empadao_atum",
+    "recipeName": "Empadão de atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_empadao_atum.png"
+  },
+  {
+    "recipeId": "al_espetadas_frango_pimentos",
+    "recipeName": "Espetadas de frango com pimentos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_espetadas_frango_pimentos.png"
+  },
+  {
+    "recipeId": "al_feijao_preto_arroz",
+    "recipeName": "Feijão preto com arroz",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_feijao_preto_arroz.png"
+  },
+  {
+    "recipeId": "al_feijoada_legumes",
+    "recipeName": "Feijoada de legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_feijoada_legumes.png"
+  },
+  {
+    "recipeId": "al_frango_arroz_brocolos",
+    "recipeName": "Frango com arroz e brócolos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frango_arroz_brocolos.png"
+  },
+  {
+    "recipeId": "al_frango_estufado_cogumelos",
+    "recipeName": "Frango estufado com cogumelos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frango_estufado_cogumelos.png"
+  },
+  {
+    "recipeId": "ja_frango_grelhado_couve_flor",
+    "recipeName": "Frango grelhado com couve-flor assada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_frango_grelhado_couve_flor.png"
+  },
+  {
+    "recipeId": "ja_frango_bimby_legumes",
+    "recipeName": "Frango na bimby com legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_frango_bimby_legumes.png"
+  },
+  {
+    "recipeId": "ja_frango_panela_pressao_legumes",
+    "recipeName": "Frango na panela de pressão com legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_frango_panela_pressao_legumes.png"
+  },
+  {
+    "recipeId": "al_frittata_legumes",
+    "recipeName": "Frittata de forno com legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frittata_legumes.png"
+  },
+  {
+    "recipeId": "sn_gelado_banana_caseiro",
+    "recipeName": "Gelado de banana caseiro",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_gelado_banana_caseiro.png"
+  },
+  {
+    "recipeId": "ja_hamburguer_frango_caseiro",
+    "recipeName": "Hambúrguer de frango caseiro com salada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_hamburguer_frango_caseiro.png"
+  },
+  {
+    "recipeId": "ja_hamburguer_vegetariano_grao",
+    "recipeName": "Hambúrguer vegetariano de grão-de-bico",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_hamburguer_vegetariano_grao.png"
+  },
+  {
+    "recipeId": "sn_iogurte_noz_mel",
+    "recipeName": "Iogurte com noz e mel",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_iogurte_noz_mel.png"
+  },
+  {
+    "recipeId": "pa_iogurte_soja_aveia_mirtilo",
+    "recipeName": "Iogurte de soja com aveia e mirtilos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_iogurte_soja_aveia_mirtilo.png"
+  },
+  {
+    "recipeId": "pa_iogurte_granola_mel",
+    "recipeName": "Iogurte grego com granola e mel",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_iogurte_granola_mel.png"
+  },
+  {
+    "recipeId": "sn_iogurte_grego_chia",
+    "recipeName": "Iogurte grego com sementes de chia",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_iogurte_grego_chia.png"
+  },
+  {
+    "recipeId": "al_lentilhas_estufadas",
+    "recipeName": "Lentilhas estufadas",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_lentilhas_estufadas.png"
+  },
+  {
+    "recipeId": "al_lombo_batata_doce_pure",
+    "recipeName": "Lombo de porco grelhado com puré de batata-doce",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_lombo_batata_doce_pure.png"
+  },
+  {
+    "recipeId": "sn_maca_manteiga_amendoim",
+    "recipeName": "Maçã com manteiga de amendoim",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_maca_manteiga_amendoim.png"
+  },
+  {
+    "recipeId": "al_massa_atum_tomate",
+    "recipeName": "Massa com atum e tomate",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_atum_tomate.png"
+  },
+  {
+    "recipeId": "al_massa_brocolos_alho",
+    "recipeName": "Massa com brócolos e alho",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_brocolos_alho.png"
+  },
+  {
+    "recipeId": "ja_massa_courgette_ralada",
+    "recipeName": "Massa com courgette ralada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_massa_courgette_ralada.png"
+  },
+  {
+    "recipeId": "al_massa_feijao_preto_milho",
+    "recipeName": "Massa com feijão preto e milho",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_feijao_preto_milho.png"
+  },
+  {
+    "recipeId": "ja_massa_molho_cogumelos",
+    "recipeName": "Massa com molho de cogumelos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_massa_molho_cogumelos.png"
+  },
+  {
+    "recipeId": "ja_massa_ovo_queijo",
+    "recipeName": "Massa com ovo e queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_massa_ovo_queijo.png"
+  },
+  {
+    "recipeId": "al_massa_molho_tomate_oregao",
+    "recipeName": "Massa penne ao molho de tomate e orégãos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_massa_molho_tomate_oregao.png"
+  },
+  {
+    "recipeId": "sn_mini_sandes_fiambre",
+    "recipeName": "Mini sandes de fiambre",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_mini_sandes_fiambre.png"
+  },
+  {
+    "recipeId": "sn_mix_frutos_secos",
+    "recipeName": "Mix de frutos secos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_mix_frutos_secos.png"
+  },
+  {
+    "recipeId": "pa_muffins_aveia_banana",
+    "recipeName": "Muffins de aveia e banana",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_muffins_aveia_banana.png"
+  },
+  {
+    "recipeId": "pa_omelete_espinafres_feta",
+    "recipeName": "Omelete de espinafres e queijo feta",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_omelete_espinafres_feta.png"
+  },
+  {
+    "recipeId": "ja_omelete_queijo_fiambre",
+    "recipeName": "Omelete de queijo e fiambre",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_omelete_queijo_fiambre.png"
+  },
+  {
+    "recipeId": "ja_omelete_proteica_salada",
+    "recipeName": "Omelete proteica com salada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_omelete_proteica_salada.png"
+  },
+  {
+    "recipeId": "pa_omelete_queijo",
+    "recipeName": "Omelete simples com queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_omelete_queijo.png"
+  },
+  {
+    "recipeId": "pa_overnight_oats_banana",
+    "recipeName": "Overnight oats de banana e canela",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_overnight_oats_banana.png"
+  },
+  {
+    "recipeId": "sn_ovo_cozido",
+    "recipeName": "Ovo cozido simples",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_ovo_cozido.png"
+  },
+  {
+    "recipeId": "pa_ovos_mexidos_cogumelos",
+    "recipeName": "Ovos mexidos com cogumelos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_ovos_mexidos_cogumelos.png"
+  },
+  {
+    "recipeId": "sn_batata_doce_airfryer_palitos",
+    "recipeName": "Palitos de batata-doce na airfryer",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_batata_doce_airfryer_palitos.png"
+  },
+  {
+    "recipeId": "sn_cenoura_humus",
+    "recipeName": "Palitos de cenoura com húmus",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_cenoura_humus.png"
+  },
+  {
+    "recipeId": "sn_pepino_queijo_creme",
+    "recipeName": "Palitos de pepino com queijo creme",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_pepino_queijo_creme.png"
+  },
+  {
+    "recipeId": "pa_panquecas_aveia_banana",
+    "recipeName": "Panquecas de aveia e banana",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_panquecas_aveia_banana.png"
+  },
+  {
+    "recipeId": "pa_papas_aveia_maca",
+    "recipeName": "Papas de aveia com maçã e canela",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_papas_aveia_maca.png"
+  },
+  {
+    "recipeId": "pa_papas_aveia_proteicas",
+    "recipeName": "Papas de aveia proteicas",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_papas_aveia_proteicas.png"
+  },
+  {
+    "recipeId": "al_frango_batata_doce",
+    "recipeName": "Peito de frango grelhado com batata-doce",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_frango_batata_doce.png"
+  },
+  {
+    "recipeId": "al_peru_grelhado_salada_mediterranica",
+    "recipeName": "Peito de peru grelhado com salada mediterrânica",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_peru_grelhado_salada_mediterranica.png"
+  },
+  {
+    "recipeId": "ja_perna_frango_assada_batata",
+    "recipeName": "Perna de frango assada com batata",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_perna_frango_assada_batata.png"
+  },
+  {
+    "recipeId": "ja_pescada_grelhada_legumes",
+    "recipeName": "Pescada grelhada com legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_pescada_grelhada_legumes.png"
+  },
+  {
+    "recipeId": "ja_pure_batata_atum",
+    "recipeName": "Puré de batata com atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_pure_batata_atum.png"
+  },
+  {
+    "recipeId": "al_pure_batata_salsicha",
+    "recipeName": "Puré de batata com salsicha grelhada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_pure_batata_salsicha.png"
+  },
+  {
+    "recipeId": "sn_queijo_fresco_tomate_cherry",
+    "recipeName": "Queijo fresco com tomate cherry",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_queijo_fresco_tomate_cherry.png"
+  },
+  {
+    "recipeId": "ja_quiche_espinafres_queijo",
+    "recipeName": "Quiche de espinafres e queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_quiche_espinafres_queijo.png"
+  },
+  {
+    "recipeId": "pa_rabanadas_simples",
+    "recipeName": "Rabanadas simples ao pequeno-almoço",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_rabanadas_simples.png"
+  },
+  {
+    "recipeId": "al_robalo_grelhado_batata",
+    "recipeName": "Robalo grelhado com batata cozida",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_robalo_grelhado_batata.png"
+  },
+  {
+    "recipeId": "ja_robalo_airfryer_legumes",
+    "recipeName": "Robalo na airfryer com legumes",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_robalo_airfryer_legumes.png"
+  },
+  {
+    "recipeId": "al_salada_cesar_simples",
+    "recipeName": "Salada César simples",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_cesar_simples.png"
+  },
+  {
+    "recipeId": "al_salada_atum_feijao",
+    "recipeName": "Salada de atum e feijão",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_atum_feijao.png"
+  },
+  {
+    "recipeId": "ja_salada_couve_milho",
+    "recipeName": "Salada de couve com milho",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_couve_milho.png"
+  },
+  {
+    "recipeId": "ja_salada_feijao_frade",
+    "recipeName": "Salada de feijão com cebola e azeite",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_feijao_frade.png"
+  },
+  {
+    "recipeId": "al_salada_frango_grelhado",
+    "recipeName": "Salada de frango grelhado",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_frango_grelhado.png"
+  },
+  {
+    "recipeId": "al_salada_grao_atum_proteica",
+    "recipeName": "Salada de grão e atum proteica",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_grao_atum_proteica.png"
+  },
+  {
+    "recipeId": "al_salada_grao_bico",
+    "recipeName": "Salada de grão-de-bico",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_grao_bico.png"
+  },
+  {
+    "recipeId": "al_salada_massa_fria",
+    "recipeName": "Salada de massa fria",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_massa_fria.png"
+  },
+  {
+    "recipeId": "ja_salada_milho_atum",
+    "recipeName": "Salada de milho e atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_milho_atum.png"
+  },
+  {
+    "recipeId": "ja_salada_ovo_maionese",
+    "recipeName": "Salada de ovo com maionese",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_ovo_maionese.png"
+  },
+  {
+    "recipeId": "al_salada_salmao_abacate",
+    "recipeName": "Salada de salmão e abacate",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salada_salmao_abacate.png"
+  },
+  {
+    "recipeId": "ja_salada_morna_lentilhas_salmao",
+    "recipeName": "Salada morna de lentilhas com salmão",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salada_morna_lentilhas_salmao.png"
+  },
+  {
+    "recipeId": "al_salmao_grelhado_brocolos",
+    "recipeName": "Salmão grelhado com brócolos",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_salmao_grelhado_brocolos.png"
+  },
+  {
+    "recipeId": "ja_salmao_airfryer_batata_doce",
+    "recipeName": "Salmão na airfryer com batata-doce",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salmao_airfryer_batata_doce.png"
+  },
+  {
+    "recipeId": "ja_salteado_camarao_legumes_variados",
+    "recipeName": "Salteado de camarão com legumes variados",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_salteado_camarao_legumes_variados.png"
+  },
+  {
+    "recipeId": "al_sandes_atum",
+    "recipeName": "Sandes de atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sandes_atum.png"
+  },
+  {
+    "recipeId": "ja_sandes_atum_milho",
+    "recipeName": "Sandes de atum e milho",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sandes_atum_milho.png"
+  },
+  {
+    "recipeId": "ja_sandes_fiambre_queijo",
+    "recipeName": "Sandes de fiambre e queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sandes_fiambre_queijo.png"
+  },
+  {
+    "recipeId": "al_sandes_frango_grelhado",
+    "recipeName": "Sandes de frango grelhado",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sandes_frango_grelhado.png"
+  },
+  {
+    "recipeId": "pa_sandes_queijo_fresco_pepino",
+    "recipeName": "Sandes de queijo fresco e pepino",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_sandes_queijo_fresco_pepino.png"
+  },
+  {
+    "recipeId": "pa_smoothie_banana_manteiga_amendoim",
+    "recipeName": "Smoothie de banana e manteiga de amendoim",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_smoothie_banana_manteiga_amendoim.png"
+  },
+  {
+    "recipeId": "sn_smoothie_morango_iogurte",
+    "recipeName": "Smoothie de morango e iogurte",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_smoothie_morango_iogurte.png"
+  },
+  {
+    "recipeId": "pa_smoothie_verde",
+    "recipeName": "Smoothie verde detox",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_smoothie_verde.png"
+  },
+  {
+    "recipeId": "al_sopa_abobora",
+    "recipeName": "Sopa de abóbora",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sopa_abobora.png"
+  },
+  {
+    "recipeId": "ja_sopa_cenoura",
+    "recipeName": "Sopa de cenoura",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_cenoura.png"
+  },
+  {
+    "recipeId": "ja_sopa_courgette",
+    "recipeName": "Sopa de courgette",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_courgette.png"
+  },
+  {
+    "recipeId": "ja_sopa_feijao_couve",
+    "recipeName": "Sopa de feijão e couve",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_feijao_couve.png"
+  },
+  {
+    "recipeId": "ja_sopa_grao_bico",
+    "recipeName": "Sopa de grão-de-bico",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_grao_bico.png"
+  },
+  {
+    "recipeId": "al_sopa_legumes_feijao",
+    "recipeName": "Sopa de legumes com feijão",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_sopa_legumes_feijao.png"
+  },
+  {
+    "recipeId": "ja_sopa_tomate",
+    "recipeName": "Sopa de tomate",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_tomate.png"
+  },
+  {
+    "recipeId": "ja_sopa_juliana",
+    "recipeName": "Sopa juliana",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_sopa_juliana.png"
+  },
+  {
+    "recipeId": "ja_tofu_grelhado_legumes",
+    "recipeName": "Tofu grelhado com legumes salteados",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tofu_grelhado_legumes.png"
+  },
+  {
+    "recipeId": "sn_torradas_arroz_atum",
+    "recipeName": "Torradas de arroz com atum",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_torradas_arroz_atum.png"
+  },
+  {
+    "recipeId": "al_tortilha_batata",
+    "recipeName": "Tortilha de batata",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_tortilha_batata.png"
+  },
+  {
+    "recipeId": "pa_tosta_abacate_ovo",
+    "recipeName": "Tosta de abacate e ovo escalfado",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_tosta_abacate_ovo.png"
+  },
+  {
+    "recipeId": "pa_tosta_manteiga_amendoim_banana",
+    "recipeName": "Tosta de manteiga de amendoim e banana",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_tosta_manteiga_amendoim_banana.png"
+  },
+  {
+    "recipeId": "sn_tosta_ovo_queijo",
+    "recipeName": "Tosta de ovo e queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_tosta_ovo_queijo.png"
+  },
+  {
+    "recipeId": "ja_tosta_queijo_derretido_fiambre",
+    "recipeName": "Tosta de queijo derretido e fiambre",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tosta_queijo_derretido_fiambre.png"
+  },
+  {
+    "recipeId": "pa_tosta_queijo_tomate",
+    "recipeName": "Tosta de queijo fresco e tomate",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_tosta_queijo_tomate.png"
+  },
+  {
+    "recipeId": "ja_tosta_sardinha",
+    "recipeName": "Tosta de sardinha",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tosta_sardinha.png"
+  },
+  {
+    "recipeId": "sn_tosta_integral_queijo_creme",
+    "recipeName": "Tosta integral com queijo creme",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/sn_tosta_integral_queijo_creme.png"
+  },
+  {
+    "recipeId": "ja_tosta_mista_salada",
+    "recipeName": "Tosta mista com salada",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_tosta_mista_salada.png"
+  },
+  {
+    "recipeId": "al_wrap_frango_alface",
+    "recipeName": "Wrap de frango e alface",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_wrap_frango_alface.png"
+  },
+  {
+    "recipeId": "pa_wrap_ovo_fiambre",
+    "recipeName": "Wrap de ovo mexido e fiambre",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/pa_wrap_ovo_fiambre.png"
+  },
+  {
+    "recipeId": "ja_wrap_queijo_tomate",
+    "recipeName": "Wrap de queijo e tomate",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/ja_wrap_queijo_tomate.png"
+  },
+  {
+    "recipeId": "al_wrap_frango_queijo",
+    "recipeName": "Wrap proteico de frango e queijo",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_wrap_frango_queijo.png"
+  },
+  {
+    "recipeId": "al_wrap_grao_bico",
+    "recipeName": "Wrap vegetariano de grão-de-bico",
+    "imageUrl": "https://jvvwwtaiduvllwsedsua.supabase.co/storage/v1/object/public/recipe-images/al_wrap_grao_bico.png"
+  }
+]

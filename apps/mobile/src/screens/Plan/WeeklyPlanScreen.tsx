@@ -6,6 +6,7 @@ import { ScreenContainer } from "@/components/ScreenContainer";
 import { Card } from "@/components/Card";
 import { Button } from "@/components/Button";
 import { Tag } from "@/components/Tag";
+import { RecipeThumbnail } from "@/components/RecipeThumbnail";
 import { useAppStore } from "@/store/useAppStore";
 import { useTheme } from "@/theme";
 import { getRecipe } from "@/data/recipes";
@@ -51,7 +52,7 @@ export function WeeklyPlanScreen() {
                 <Card key={`${dayIndex}-${item.mealType}`}>
                   <Pressable onPress={() => navigation.navigate("RecipeDetail", { recipeId: recipe.id })}>
                     <View style={{ flexDirection: "row", gap: spacing.md, alignItems: "center" }}>
-                      <Text style={{ fontSize: 32 }}>{recipe.imageEmoji}</Text>
+                      <RecipeThumbnail imageUrl={recipe.imageUrl} imageEmoji={recipe.imageEmoji} size={56} />
                       <View style={{ flex: 1 }}>
                         <Tag label={MEAL_LABELS[item.mealType]} />
                         <Text style={[typography.bodyBold, { color: colors.text }]}>{recipe.name}</Text>

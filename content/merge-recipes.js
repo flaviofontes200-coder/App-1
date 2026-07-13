@@ -34,6 +34,20 @@ if (missing.length > 0) {
   process.exit(1);
 }
 
+// Enriquece com URLs de imagem já carregadas (gerado por upload-recipe-images.js), se existir.
+const imageUrlsPath = path.join(__dirname, "recipe-image-urls.json");
+if (fs.existsSync(imageUrlsPath)) {
+  const imageUrlById = new Map(JSON.parse(fs.readFileSync(imageUrlsPath, "utf-8")).map((e) => [e.recipeId, e.imageUrl]));
+  let matched = 0;
+  for (const r of all) {
+    if (imageUrlById.has(r.id)) {
+      r.imageUrl = imageUrlById.get(r.id);
+      matched++;
+    }
+  }
+  console.log(`Imagens associadas: ${matched}/${all.length}`);
+}
+
 fs.writeFileSync(path.join(__dirname, "recipes.json"), JSON.stringify(all, null, 2));
 console.log("Merged", all.length, "recipes into content/recipes.json");
 

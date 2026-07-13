@@ -4,6 +4,7 @@ import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { ScreenContainer } from "@/components/ScreenContainer";
 import { Card } from "@/components/Card";
 import { Chip } from "@/components/Chip";
+import { RecipeThumbnail } from "@/components/RecipeThumbnail";
 import { useAppStore } from "@/store/useAppStore";
 import { useTheme } from "@/theme";
 import { RECIPES } from "@/data/recipes";
@@ -47,7 +48,7 @@ export function SwapRecipeScreen({ route, navigation }: Props) {
           }}
         >
           <View style={{ flexDirection: "row", gap: spacing.md, alignItems: "center" }}>
-            <Text style={{ fontSize: 32 }}>{recipe.imageEmoji}</Text>
+            <RecipeThumbnail imageUrl={recipe.imageUrl} imageEmoji={recipe.imageEmoji} size={56} />
             <View style={{ flex: 1 }}>
               <Text style={[typography.bodyBold, { color: colors.text }]}>{recipe.name}</Text>
               <Text style={[typography.caption, { color: colors.textMuted }]}>

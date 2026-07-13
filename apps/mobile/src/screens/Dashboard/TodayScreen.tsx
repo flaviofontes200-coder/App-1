@@ -5,6 +5,7 @@ import { NativeStackNavigationProp } from "@react-navigation/native-stack";
 import { ScreenContainer } from "@/components/ScreenContainer";
 import { Card } from "@/components/Card";
 import { Tag } from "@/components/Tag";
+import { RecipeThumbnail } from "@/components/RecipeThumbnail";
 import { useAppStore } from "@/store/useAppStore";
 import { useTheme } from "@/theme";
 import { getRecipe } from "@/data/recipes";
@@ -40,7 +41,7 @@ export function TodayScreen() {
           return (
             <Card key={`${item.mealType}-${recipe.id}`} onPress={() => navigation.navigate("RecipeDetail", { recipeId: recipe.id })}>
               <View style={{ flexDirection: "row", gap: spacing.md, alignItems: "center" }}>
-                <Text style={{ fontSize: 40 }}>{recipe.imageEmoji}</Text>
+                <RecipeThumbnail imageUrl={recipe.imageUrl} imageEmoji={recipe.imageEmoji} size={64} />
                 <View style={{ flex: 1, gap: spacing.xs }}>
                   <Tag label={item.mealType === "almoco" ? "Almoço" : item.mealType === "jantar" ? "Jantar" : item.mealType === "pequeno_almoco" ? "Pequeno-almoço" : "Snack"} tone="accent" />
                   <Text style={[typography.subtitle, { color: colors.text }]}>{recipe.name}</Text>

@@ -1,0 +1,782 @@
+[
+  {
+    "recipeId": "ja_almondegas_molho_tomate",
+    "recipeName": "Almôndegas de carne com molho de tomate",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_51 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_51 (1).png"
+  },
+  {
+    "recipeId": "ja_almondegas_peru_pure_batata_doce",
+    "recipeName": "Almôndegas de peru com puré de batata-doce",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_51 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_51 (2).png"
+  },
+  {
+    "recipeId": "sn_amendoas_frutos_vermelhos",
+    "recipeName": "Amêndoas e frutos vermelhos",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_51 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_51 (3).png"
+  },
+  {
+    "recipeId": "al_arroz_atum",
+    "recipeName": "Arroz de atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_51 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_51 (4).png"
+  },
+  {
+    "recipeId": "al_arroz_frango_legumes",
+    "recipeName": "Arroz de frango e legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_51 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_51 (5).png"
+  },
+  {
+    "recipeId": "al_arroz_frango_simples",
+    "recipeName": "Arroz de frango simples",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_52 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_52 (6).png"
+  },
+  {
+    "recipeId": "al_arroz_legumes",
+    "recipeName": "Arroz de legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_52 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_52 (7).png"
+  },
+  {
+    "recipeId": "ja_arroz_tomate_ovos",
+    "recipeName": "Arroz de tomate com ovos estrelados",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_52 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_52 (8).png"
+  },
+  {
+    "recipeId": "ja_bacalhau_assado_batata_murro",
+    "recipeName": "Bacalhau assado com batata a murro",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_53 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_53 (9).png"
+  },
+  {
+    "recipeId": "al_bacalhau_grao_bico",
+    "recipeName": "Bacalhau com grão-de-bico",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_54_54 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_54_54 (10).png"
+  },
+  {
+    "recipeId": "sn_banana_chocolate",
+    "recipeName": "Banana com chocolate negro derretido",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_18 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_18 (1).png"
+  },
+  {
+    "recipeId": "al_batata_murro_ovos",
+    "recipeName": "Batata a murro com ovos estrelados",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (2).png"
+  },
+  {
+    "recipeId": "ja_batata_assada_atum",
+    "recipeName": "Batata assada recheada com atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (3).png"
+  },
+  {
+    "recipeId": "sn_bolachas_arroz_manteiga_amendoim",
+    "recipeName": "Bolachas de arroz com manteiga de amendoim",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (4).png"
+  },
+  {
+    "recipeId": "sn_bolinhas_energeticas_aveia",
+    "recipeName": "Bolinhas energéticas de aveia",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (5).png"
+  },
+  {
+    "recipeId": "pa_bowl_iogurte_frutas",
+    "recipeName": "Bowl de iogurte grego com frutas variadas",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (6).png"
+  },
+  {
+    "recipeId": "al_bowl_quinoa_frango",
+    "recipeName": "Bowl de quinoa com frango e legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (7).png"
+  },
+  {
+    "recipeId": "al_bowl_tofu_quinoa",
+    "recipeName": "Bowl de tofu grelhado com quinoa",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_19 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_19 (8).png"
+  },
+  {
+    "recipeId": "al_bowl_atum_quinoa",
+    "recipeName": "Bowl proteico de atum e quinoa",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_20 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_20 (9).png"
+  },
+  {
+    "recipeId": "ja_camarao_alho_limao",
+    "recipeName": "Camarão com alho e limão",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_57_21 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_57_21 (10).png"
+  },
+  {
+    "recipeId": "al_camarao_courgette",
+    "recipeName": "Camarão salteado com courgette",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (1).png"
+  },
+  {
+    "recipeId": "ja_carne_vaca_grelhada_salada",
+    "recipeName": "Carne de vaca grelhada com salada",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (2).png"
+  },
+  {
+    "recipeId": "al_carne_peru_legumes",
+    "recipeName": "Carne picada de peru com legumes salteados",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (3).png"
+  },
+  {
+    "recipeId": "pa_chia_pudding_frutos_vermelhos",
+    "recipeName": "Chia pudding com frutos vermelhos",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (4).png"
+  },
+  {
+    "recipeId": "ja_costeletas_porco_grelhadas",
+    "recipeName": "Costeletas de porco grelhadas com salada",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (5).png"
+  },
+  {
+    "recipeId": "ja_crepe_salgado_queijo",
+    "recipeName": "Crepe salgado de queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (6).png"
+  },
+  {
+    "recipeId": "al_dourada_assada_legumes",
+    "recipeName": "Dourada assada com legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_16 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_16 (7).png"
+  },
+  {
+    "recipeId": "ja_dourada_airfryer",
+    "recipeName": "Dourada na airfryer",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_17 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_17 (8).png"
+  },
+  {
+    "recipeId": "sn_edamame_temperado",
+    "recipeName": "Edamame temperado",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_18 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_18 (9).png"
+  },
+  {
+    "recipeId": "al_empadao_atum",
+    "recipeName": "Empadão de atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_18 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_18 (10).png"
+  },
+  {
+    "recipeId": "al_espetadas_frango_pimentos",
+    "recipeName": "Espetadas de frango com pimentos",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_50 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_50 (1).png"
+  },
+  {
+    "recipeId": "al_feijao_preto_arroz",
+    "recipeName": "Feijão preto com arroz",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_51 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_51 (2).png"
+  },
+  {
+    "recipeId": "al_feijoada_legumes",
+    "recipeName": "Feijoada de legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_51 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_51 (3).png"
+  },
+  {
+    "recipeId": "al_frango_arroz_brocolos",
+    "recipeName": "Frango com arroz e brócolos",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_52 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_52 (4).png"
+  },
+  {
+    "recipeId": "al_frango_estufado_cogumelos",
+    "recipeName": "Frango estufado com cogumelos",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_53 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_53 (5).png"
+  },
+  {
+    "recipeId": "ja_frango_grelhado_couve_flor",
+    "recipeName": "Frango grelhado com couve-flor assada",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_53 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_53 (6).png"
+  },
+  {
+    "recipeId": "ja_frango_bimby_legumes",
+    "recipeName": "Frango na bimby com legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_53 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_53 (7).png"
+  },
+  {
+    "recipeId": "ja_frango_panela_pressao_legumes",
+    "recipeName": "Frango na panela de pressão com legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_53 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_53 (8).png"
+  },
+  {
+    "recipeId": "al_frittata_legumes",
+    "recipeName": "Frittata de forno com legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_53 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_53 (9).png"
+  },
+  {
+    "recipeId": "sn_gelado_banana_caseiro",
+    "recipeName": "Gelado de banana caseiro",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_58_53 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_58_53 (10).png"
+  },
+  {
+    "recipeId": "ja_hamburguer_frango_caseiro",
+    "recipeName": "Hambúrguer de frango caseiro com salada",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (1).png"
+  },
+  {
+    "recipeId": "ja_hamburguer_vegetariano_grao",
+    "recipeName": "Hambúrguer vegetariano de grão-de-bico",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (2).png"
+  },
+  {
+    "recipeId": "sn_iogurte_noz_mel",
+    "recipeName": "Iogurte com noz e mel",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (3).png"
+  },
+  {
+    "recipeId": "pa_iogurte_soja_aveia_mirtilo",
+    "recipeName": "Iogurte de soja com aveia e mirtilos",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (4).png"
+  },
+  {
+    "recipeId": "pa_iogurte_granola_mel",
+    "recipeName": "Iogurte grego com granola e mel",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (5).png"
+  },
+  {
+    "recipeId": "sn_iogurte_grego_chia",
+    "recipeName": "Iogurte grego com sementes de chia",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (6).png"
+  },
+  {
+    "recipeId": "al_lentilhas_estufadas",
+    "recipeName": "Lentilhas estufadas",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (7).png"
+  },
+  {
+    "recipeId": "al_lombo_batata_doce_pure",
+    "recipeName": "Lombo de porco grelhado com puré de batata-doce",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (8).png"
+  },
+  {
+    "recipeId": "sn_maca_manteiga_amendoim",
+    "recipeName": "Maçã com manteiga de amendoim",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (9).png"
+  },
+  {
+    "recipeId": "al_massa_atum_tomate",
+    "recipeName": "Massa com atum e tomate",
+    "imageFile": "ChatGPT Image 9_07_2026, 21_59_39 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 21_59_39 (10).png"
+  },
+  {
+    "recipeId": "al_massa_brocolos_alho",
+    "recipeName": "Massa com brócolos e alho",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_17 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_17 (1).png"
+  },
+  {
+    "recipeId": "ja_massa_courgette_ralada",
+    "recipeName": "Massa com courgette ralada",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_17 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_17 (2).png"
+  },
+  {
+    "recipeId": "al_massa_feijao_preto_milho",
+    "recipeName": "Massa com feijão preto e milho",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_17 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_17 (3).png"
+  },
+  {
+    "recipeId": "ja_massa_molho_cogumelos",
+    "recipeName": "Massa com molho de cogumelos",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_17 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_17 (4).png"
+  },
+  {
+    "recipeId": "ja_massa_ovo_queijo",
+    "recipeName": "Massa com ovo e queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_18 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_18 (5).png"
+  },
+  {
+    "recipeId": "al_massa_molho_tomate_oregao",
+    "recipeName": "Massa penne ao molho de tomate e orégãos",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_18 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_18 (6).png"
+  },
+  {
+    "recipeId": "sn_mini_sandes_fiambre",
+    "recipeName": "Mini sandes de fiambre",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_18 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_18 (7).png"
+  },
+  {
+    "recipeId": "sn_mix_frutos_secos",
+    "recipeName": "Mix de frutos secos",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_18 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_18 (8).png"
+  },
+  {
+    "recipeId": "pa_muffins_aveia_banana",
+    "recipeName": "Muffins de aveia e banana",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_19 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_19 (9).png"
+  },
+  {
+    "recipeId": "pa_omelete_espinafres_feta",
+    "recipeName": "Omelete de espinafres e queijo feta",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_20 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_20 (10).png"
+  },
+  {
+    "recipeId": "ja_omelete_queijo_fiambre",
+    "recipeName": "Omelete de queijo e fiambre",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_54 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_54 (1).png"
+  },
+  {
+    "recipeId": "ja_omelete_proteica_salada",
+    "recipeName": "Omelete proteica com salada",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_55 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_55 (2).png"
+  },
+  {
+    "recipeId": "pa_omelete_queijo",
+    "recipeName": "Omelete simples com queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_55 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_55 (3).png"
+  },
+  {
+    "recipeId": "pa_overnight_oats_banana",
+    "recipeName": "Overnight oats de banana e canela",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_55 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_55 (4).png"
+  },
+  {
+    "recipeId": "sn_ovo_cozido",
+    "recipeName": "Ovo cozido simples",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_55 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_55 (5).png"
+  },
+  {
+    "recipeId": "pa_ovos_mexidos_cogumelos",
+    "recipeName": "Ovos mexidos com cogumelos",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_55 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_55 (6).png"
+  },
+  {
+    "recipeId": "sn_batata_doce_airfryer_palitos",
+    "recipeName": "Palitos de batata-doce na airfryer",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_56 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_56 (7).png"
+  },
+  {
+    "recipeId": "sn_cenoura_humus",
+    "recipeName": "Palitos de cenoura com húmus",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_56 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_56 (8).png"
+  },
+  {
+    "recipeId": "sn_pepino_queijo_creme",
+    "recipeName": "Palitos de pepino com queijo creme",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_56 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_56 (9).png"
+  },
+  {
+    "recipeId": "pa_panquecas_aveia_banana",
+    "recipeName": "Panquecas de aveia e banana",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_00_56 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_00_56 (10).png"
+  },
+  {
+    "recipeId": "pa_papas_aveia_maca",
+    "recipeName": "Papas de aveia com maçã e canela",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_24 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_24 (1).png"
+  },
+  {
+    "recipeId": "pa_papas_aveia_proteicas",
+    "recipeName": "Papas de aveia proteicas",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_26 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_26 (2).png"
+  },
+  {
+    "recipeId": "al_frango_batata_doce",
+    "recipeName": "Peito de frango grelhado com batata-doce",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_28 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_28 (3).png"
+  },
+  {
+    "recipeId": "al_peru_grelhado_salada_mediterranica",
+    "recipeName": "Peito de peru grelhado com salada mediterrânica",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_29 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_29 (4).png"
+  },
+  {
+    "recipeId": "ja_perna_frango_assada_batata",
+    "recipeName": "Perna de frango assada com batata",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_30 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_30 (5).png"
+  },
+  {
+    "recipeId": "ja_pescada_grelhada_legumes",
+    "recipeName": "Pescada grelhada com legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_30 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_30 (6).png"
+  },
+  {
+    "recipeId": "ja_pure_batata_atum",
+    "recipeName": "Puré de batata com atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_31 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_31 (7).png"
+  },
+  {
+    "recipeId": "al_pure_batata_salsicha",
+    "recipeName": "Puré de batata com salsicha grelhada",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_32 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_32 (8).png"
+  },
+  {
+    "recipeId": "sn_queijo_fresco_tomate_cherry",
+    "recipeName": "Queijo fresco com tomate cherry",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_33 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_33 (9).png"
+  },
+  {
+    "recipeId": "ja_quiche_espinafres_queijo",
+    "recipeName": "Quiche de espinafres e queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_01_33 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_01_33 (10).png"
+  },
+  {
+    "recipeId": "pa_rabanadas_simples",
+    "recipeName": "Rabanadas simples ao pequeno-almoço",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_13 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_13 (1).png"
+  },
+  {
+    "recipeId": "al_robalo_grelhado_batata",
+    "recipeName": "Robalo grelhado com batata cozida",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_15 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_15 (2).png"
+  },
+  {
+    "recipeId": "ja_robalo_airfryer_legumes",
+    "recipeName": "Robalo na airfryer com legumes",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_16 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_16 (3).png"
+  },
+  {
+    "recipeId": "al_salada_cesar_simples",
+    "recipeName": "Salada César simples",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_18 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_18 (4).png"
+  },
+  {
+    "recipeId": "al_salada_atum_feijao",
+    "recipeName": "Salada de atum e feijão",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_18 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_18 (5).png"
+  },
+  {
+    "recipeId": "ja_salada_couve_milho",
+    "recipeName": "Salada de couve com milho",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_19 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_19 (6).png"
+  },
+  {
+    "recipeId": "ja_salada_feijao_frade",
+    "recipeName": "Salada de feijão com cebola e azeite",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_20 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_20 (7).png"
+  },
+  {
+    "recipeId": "al_salada_frango_grelhado",
+    "recipeName": "Salada de frango grelhado",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_21 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_21 (8).png"
+  },
+  {
+    "recipeId": "al_salada_grao_atum_proteica",
+    "recipeName": "Salada de grão e atum proteica",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_22 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_22 (9).png"
+  },
+  {
+    "recipeId": "al_salada_grao_bico",
+    "recipeName": "Salada de grão-de-bico",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_02_22 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_02_22 (10).png"
+  },
+  {
+    "recipeId": "al_salada_massa_fria",
+    "recipeName": "Salada de massa fria",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_09 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_09 (1).png"
+  },
+  {
+    "recipeId": "ja_salada_milho_atum",
+    "recipeName": "Salada de milho e atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_10 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_10 (2).png"
+  },
+  {
+    "recipeId": "ja_salada_ovo_maionese",
+    "recipeName": "Salada de ovo com maionese",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_11 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_11 (3).png"
+  },
+  {
+    "recipeId": "al_salada_salmao_abacate",
+    "recipeName": "Salada de salmão e abacate",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_12 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_12 (4).png"
+  },
+  {
+    "recipeId": "ja_salada_morna_lentilhas_salmao",
+    "recipeName": "Salada morna de lentilhas com salmão",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_13 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_13 (5).png"
+  },
+  {
+    "recipeId": "al_salmao_grelhado_brocolos",
+    "recipeName": "Salmão grelhado com brócolos",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_14 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_14 (6).png"
+  },
+  {
+    "recipeId": "ja_salmao_airfryer_batata_doce",
+    "recipeName": "Salmão na airfryer com batata-doce",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_15 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_15 (7).png"
+  },
+  {
+    "recipeId": "ja_salteado_camarao_legumes_variados",
+    "recipeName": "Salteado de camarão com legumes variados",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_15 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_15 (8).png"
+  },
+  {
+    "recipeId": "al_sandes_atum",
+    "recipeName": "Sandes de atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_16 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_16 (9).png"
+  },
+  {
+    "recipeId": "ja_sandes_atum_milho",
+    "recipeName": "Sandes de atum e milho",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_16 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_16 (10).png"
+  },
+  {
+    "recipeId": "ja_sandes_fiambre_queijo",
+    "recipeName": "Sandes de fiambre e queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_41 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_41 (1).png"
+  },
+  {
+    "recipeId": "al_sandes_frango_grelhado",
+    "recipeName": "Sandes de frango grelhado",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_41 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_41 (2).png"
+  },
+  {
+    "recipeId": "pa_sandes_queijo_fresco_pepino",
+    "recipeName": "Sandes de queijo fresco e pepino",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_42 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_42 (3).png"
+  },
+  {
+    "recipeId": "pa_smoothie_banana_manteiga_amendoim",
+    "recipeName": "Smoothie de banana e manteiga de amendoim",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_43 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_43 (4).png"
+  },
+  {
+    "recipeId": "sn_smoothie_morango_iogurte",
+    "recipeName": "Smoothie de morango e iogurte",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_44 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_44 (5).png"
+  },
+  {
+    "recipeId": "pa_smoothie_verde",
+    "recipeName": "Smoothie verde detox",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_44 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_44 (6).png"
+  },
+  {
+    "recipeId": "al_sopa_abobora",
+    "recipeName": "Sopa de abóbora",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_45 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_45 (7).png"
+  },
+  {
+    "recipeId": "ja_sopa_cenoura",
+    "recipeName": "Sopa de cenoura",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_45 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_45 (8).png"
+  },
+  {
+    "recipeId": "ja_sopa_courgette",
+    "recipeName": "Sopa de courgette",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_46 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_46 (9).png"
+  },
+  {
+    "recipeId": "ja_sopa_feijao_couve",
+    "recipeName": "Sopa de feijão e couve",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_03_46 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_03_46 (10).png"
+  },
+  {
+    "recipeId": "ja_sopa_grao_bico",
+    "recipeName": "Sopa de grão-de-bico",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_39 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_39 (1).png"
+  },
+  {
+    "recipeId": "al_sopa_legumes_feijao",
+    "recipeName": "Sopa de legumes com feijão",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_42 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_42 (2).png"
+  },
+  {
+    "recipeId": "ja_sopa_tomate",
+    "recipeName": "Sopa de tomate",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_43 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_43 (3).png"
+  },
+  {
+    "recipeId": "ja_sopa_juliana",
+    "recipeName": "Sopa juliana",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_43 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_43 (4).png"
+  },
+  {
+    "recipeId": "ja_tofu_grelhado_legumes",
+    "recipeName": "Tofu grelhado com legumes salteados",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_44 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_44 (5).png"
+  },
+  {
+    "recipeId": "sn_torradas_arroz_atum",
+    "recipeName": "Torradas de arroz com atum",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_45 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_45 (6).png"
+  },
+  {
+    "recipeId": "al_tortilha_batata",
+    "recipeName": "Tortilha de batata",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_46 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_46 (7).png"
+  },
+  {
+    "recipeId": "pa_tosta_abacate_ovo",
+    "recipeName": "Tosta de abacate e ovo escalfado",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_46 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_46 (8).png"
+  },
+  {
+    "recipeId": "pa_tosta_manteiga_amendoim_banana",
+    "recipeName": "Tosta de manteiga de amendoim e banana",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_47 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_47 (9).png"
+  },
+  {
+    "recipeId": "sn_tosta_ovo_queijo",
+    "recipeName": "Tosta de ovo e queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_04_47 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_04_47 (10).png"
+  },
+  {
+    "recipeId": "ja_tosta_queijo_derretido_fiambre",
+    "recipeName": "Tosta de queijo derretido e fiambre",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_26 (1).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_26 (1).png"
+  },
+  {
+    "recipeId": "pa_tosta_queijo_tomate",
+    "recipeName": "Tosta de queijo fresco e tomate",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_27 (2).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_27 (2).png"
+  },
+  {
+    "recipeId": "ja_tosta_sardinha",
+    "recipeName": "Tosta de sardinha",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_28 (3).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_28 (3).png"
+  },
+  {
+    "recipeId": "sn_tosta_integral_queijo_creme",
+    "recipeName": "Tosta integral com queijo creme",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_28 (4).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_28 (4).png"
+  },
+  {
+    "recipeId": "ja_tosta_mista_salada",
+    "recipeName": "Tosta mista com salada",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_29 (5).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_29 (5).png"
+  },
+  {
+    "recipeId": "al_wrap_frango_alface",
+    "recipeName": "Wrap de frango e alface",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_29 (6).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_29 (6).png"
+  },
+  {
+    "recipeId": "pa_wrap_ovo_fiambre",
+    "recipeName": "Wrap de ovo mexido e fiambre",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_30 (7).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_30 (7).png"
+  },
+  {
+    "recipeId": "ja_wrap_queijo_tomate",
+    "recipeName": "Wrap de queijo e tomate",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_30 (8).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_30 (8).png"
+  },
+  {
+    "recipeId": "al_wrap_frango_queijo",
+    "recipeName": "Wrap proteico de frango e queijo",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_31 (9).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_31 (9).png"
+  },
+  {
+    "recipeId": "al_wrap_grao_bico",
+    "recipeName": "Wrap vegetariano de grão-de-bico",
+    "imageFile": "ChatGPT Image 9_07_2026, 22_05_32 (10).png",
+    "imagePath": "H:\\Flávio\\Imagens pratos app\\ChatGPT Image 9_07_2026, 22_05_32 (10).png"
+  }
+]

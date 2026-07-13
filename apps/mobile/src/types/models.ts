@@ -101,6 +101,7 @@ export interface Recipe {
   id: string;
   name: string;
   imageEmoji: string;
+  imageUrl?: string;
   mealType: MealType;
   prepMinutes: number;
   difficulty: "facil" | "medio" | "dificil";
